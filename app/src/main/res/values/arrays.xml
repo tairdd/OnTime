@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sort_options">
+        <item>Fastest</item>
+        <item>Less walking</item>
+        <item>Fewer transfers</item>
+        <item>Cheapest</item>
+    </string-array>
+    <string-array name="lines_and_stations">
+        <item>Select line or station</item>
+        <item>Line 12</item>
+        <item>Line 18</item>
+        <item>Line 22</item>
+        <item>Central Station</item>
+        <item>City Hall</item>
+    </string-array>
+</resources>

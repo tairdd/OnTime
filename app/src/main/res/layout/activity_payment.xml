@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="6dp"
+        android:background="@color/white"
+        android:elevation="1dp">
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="9dp"
+            android:src="@drawable/ic_back"
+            android:tint="@color/purple"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/back" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/txt_title"
+                style="@style/Text.ScreenTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bus Payment" />
+        </LinearLayout>
+        <Space
+            android:layout_width="40dp"
+            android:layout_height="40dp" />
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="24dp"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_lavender"
+                android:gravity="center_horizontal"
+                android:padding="20dp"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+                <ImageView
+                    android:layout_width="180dp"
+                    android:layout_height="180dp"
+                    android:src="@drawable/img_qr"
+                    android:contentDescription="@null"
+                    android:background="@color/white"
+                    android:padding="8dp" />
+                <TextView
+                    style="@style/Text.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Valid for 1 ride"
+                    android:textSize="18sp"
+                    android:textColor="@color/purple"
+                    android:layout_marginTop="14dp" />
+                <TextView
+                    android:id="@+id/txt_expires"
+                    style="@style/Text.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Expires in 02:58"
+                    android:textColor="@color/text_gray" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/row_card"
+                style="@style/Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp">
+                <ImageView
+                    style="@style/IconCircle"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_payment"
+                    android:background="@drawable/bg_circle"
+                    android:tint="@color/white"
+                    android:contentDescription="@null" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+                    <TextView
+                        style="@style/Text.Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rav-Kav" />
+                    <TextView
+                        style="@style/Text.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Balance: ₪32.50"
+                        android:layout_marginTop="2dp" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/Chevron"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/btn_add_credit"
+                style="@style/Btn.Purple"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Add Credit"
+                android:layout_marginTop="18dp" />
+            <TextView
+                android:id="@+id/btn_add_method"
+                style="@style/Btn.Soft"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:text="Add payment method"
+                android:layout_marginTop="10dp"
+                android:drawableStart="@drawable/ic_add" />
+        </LinearLayout>
+    </ScrollView>
+    <include
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        layout="@layout/view_bottom_nav" />
+</LinearLayout>

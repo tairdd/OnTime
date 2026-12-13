@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <!-- Brand palette taken from the milestone 2 screen designs -->
+    <color name="purple_dark">#FF2E1A6B</color>
+    <color name="purple">#FF4A2391</color>
+    <color name="purple_mid">#FF5B2DB0</color>
+    <color name="purple_light">#FF7B4FD6</color>
+    <color name="lavender">#FFEAE6FB</color>
+    <color name="lavender_soft">#FFF3F1FD</color>
+    <color name="orange">#FFFF6B1A</color>
+    <color name="orange_light">#FFFF9A2E</color>
+    <color name="orange_soft">#FFFFEBDD</color>
+    <color name="amber">#FFFFA726</color>
+
+    <color name="bg">#FFF7F6FD</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="text_dark">#FF1F1A5C</color>
+    <color name="text_gray">#FF8D8AAE</color>
+    <color name="divider">#FFE6E3F3</color>
+
+    <color name="green">#FF19A66B</color>
+    <color name="red">#FFE5484D</color>
+    <color name="teal">#FF12968A</color>
+    <color name="blue">#FF3557C9</color>
+    <color name="magenta">#FFB833D9</color>
+
+    <!-- Map placeholder colors -->
+    <color name="map_land">#FFF1EFE6</color>
+    <color name="map_park">#FFCFE6C4</color>
+    <color name="map_road">#FFFFFFFF</color>
+    <color name="map_main_road">#FFF7D774</color>
 </resources>

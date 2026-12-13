@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="6dp"
+        android:background="@color/white"
+        android:elevation="1dp">
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="9dp"
+            android:src="@drawable/ic_back"
+            android:tint="@color/purple"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/back" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:gravity="start"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/txt_title"
+                style="@style/Text.ScreenTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Plan Your Route" />
+        </LinearLayout>
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="24dp"
+            android:orientation="vertical">
+            <LinearLayout
+                style="@style/SegmentTrack"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp">
+                <TextView
+                    android:id="@+id/seg_route"
+                    style="@style/Segment"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:text="Route"
+                    android:background="@drawable/bg_segment_on_orange"
+                    android:textColor="@color/white" />
+                <TextView
+                    android:id="@+id/seg_lines"
+                    style="@style/Segment"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:text="Lines" />
+                <TextView
+                    android:id="@+id/seg_stations"
+                    style="@style/Segment"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:text="Bus Stations" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/row_from"
+                style="@style/Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+                <ImageView
+                    style="@style/IconCircle"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_pin"
+                    android:background="@drawable/bg_icon_circle"
+                    android:tint="@color/purple"
+                    android:contentDescription="@null" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+                    <TextView
+                        style="@style/Text.Label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="From" />
+                    <EditText
+                        android:id="@+id/input_from"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:background="@null"
+                        android:hint="Current Location"
+                        android:inputType="text"
+                        android:textSize="15sp"
+                        android:textColorHint="@color/text_dark"
+                        android:textColor="@color/text_dark"
+                        android:padding="0dp"
+                        android:importantForAutofill="no" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/Chevron"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/row_to"
+                style="@style/Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+                <ImageView
+                    style="@style/IconCircle"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_pin"
+                    android:background="@drawable/bg_icon_circle"
+                    android:tint="@color/purple"
+                    android:contentDescription="@null" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+                    <TextView
+                        style="@style/Text.Label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="To" />
+                    <EditText
+                        android:id="@+id/input_to"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:background="@null"
+                        android:hint="Destination"
+                        android:inputType="text"
+                        android:textSize="15sp"
+                        android:textColorHint="@color/text_dark"
+                        android:textColor="@color/text_dark"
+                        android:padding="0dp"
+                        android:importantForAutofill="no" />
+                </LinearLayout>
+                <ImageView
+                    style="@style/Chevron"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null" />
+            </LinearLayout>
+            <LinearLayout
+                style="@style/SegmentTrack"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="14dp">
+                <TextView
+                    android:id="@+id/seg_now"
+                    style="@style/Segment"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:text="Now"
+                    android:background="@drawable/bg_segment_on_purple"
+                    android:textColor="@color/white" />
+                <TextView
+                    android:id="@+id/seg_depart"
+                    style="@style/Segment"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:text="Depart at" />
+                <TextView
+                    android:id="@+id/seg_arrive"
+                    style="@style/Segment"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:text="Arrive by" />
+            </LinearLayout>
+            <LinearLayout
+                style="@style/Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="14dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="6dp">
+                <LinearLayout
+                    android:id="@+id/btn_preferences"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?android:attr/selectableItemBackground"
+                    android:paddingBottom="4dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:src="@drawable/ic_tune"
+                        android:contentDescription="@null"
+                        android:tint="@color/purple" />
+                    <TextView
+                        style="@style/Text.Section"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Preferences"
+                        android:layout_marginStart="10dp" />
+                    <ImageView
+                        android:id="@+id/img_pref_arrow"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_collapse"
+                        android:contentDescription="@null"
+                        android:tint="@color/purple" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/list_preferences"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_speed"
+                            android:contentDescription="@null"
+                            android:tint="@color/purple" />
+                        <TextView
+                            style="@style/Text.Body"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Fastest route"
+                            android:layout_marginStart="12dp" />
+                        <Switch
+                            android:id="@+id/switch_fastest"
+                            style="@style/PurpleSwitch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_transfer"
+                            android:contentDescription="@null"
+                            android:tint="@color/purple" />
+                        <TextView
+                            style="@style/Text.Body"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Less transfers"
+                            android:layout_marginStart="12dp" />
+                        <Switch
+                            android:id="@+id/switch_less_transfers"
+                            style="@style/PurpleSwitch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_walk"
+                            android:contentDescription="@null"
+                            android:tint="@color/purple" />
+                        <TextView
+                            style="@style/Text.Body"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Less walking"
+                            android:layout_marginStart="12dp" />
+                        <Switch
+                            android:id="@+id/switch_less_walking"
+                            style="@style/PurpleSwitch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_money"
+                            android:contentDescription="@null"
+                            android:tint="@color/purple" />
+                        <TextView
+                            style="@style/Text.Body"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Lower cost"
+                            android:layout_marginStart="12dp" />
+                        <Switch
+                            android:id="@+id/switch_lower_cost"
+                            style="@style/PurpleSwitch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_group"
+                            android:contentDescription="@null"
+                            android:tint="@color/purple" />
+                        <TextView
+                            style="@style/Text.Body"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Less crowded"
+                            android:layout_marginStart="12dp" />
+                        <Switch
+                            android:id="@+id/switch_less_crowded"
+                            style="@style/PurpleSwitch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        <ImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:src="@drawable/ic_accessible"
+                            android:contentDescription="@null"
+                            android:tint="@color/purple" />
+                        <TextView
+                            style="@style/Text.Body"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Accessible route"
+                            android:layout_marginStart="12dp" />
+                        <Switch
+                            android:id="@+id/switch_accessible"
+                            style="@style/PurpleSwitch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView
+                android:id="@+id/btn_search"
+                style="@style/Btn.Orange"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Search"
+                android:layout_marginTop="20dp" />
+        </LinearLayout>
+    </ScrollView>
+    <include
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        layout="@layout/view_bottom_nav" />
+</LinearLayout>

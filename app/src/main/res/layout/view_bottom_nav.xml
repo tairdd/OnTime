@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottom_nav"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_bottom_nav"
+    android:elevation="12dp"
+    android:paddingStart="6dp"
+    android:paddingEnd="6dp">
+
+    <!-- Shared bottom navigation. Wired in BaseActivity.setupBottomNav() -->
+    <LinearLayout
+        android:id="@+id/nav_home"
+        style="@style/NavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/nav_home_icon"
+            style="@style/NavIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_home"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/nav_home_label"
+            style="@style/NavLabel"
+            android:text="Home" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/nav_search"
+        style="@style/NavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/nav_search_icon"
+            style="@style/NavIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_search"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/nav_search_label"
+            style="@style/NavLabel"
+            android:text="Search" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/nav_map"
+        style="@style/NavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/nav_map_icon"
+            style="@style/NavIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_map"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/nav_map_label"
+            style="@style/NavLabel"
+            android:text="Map" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/nav_chat"
+        style="@style/NavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/nav_chat_icon"
+            style="@style/NavIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_chat"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/nav_chat_label"
+            style="@style/NavLabel"
+            android:text="AI Chat" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/nav_profile"
+        style="@style/NavItem"
+        android:layout_width="0dp"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/nav_profile_icon"
+            style="@style/NavIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_person"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/nav_profile_label"
+            style="@style/NavLabel"
+            android:text="Profile" />
+    </LinearLayout>
+</LinearLayout>
